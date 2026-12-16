@@ -242,6 +242,7 @@
       "sina:5337582931804642"
     ],
     "bilibili-rss": [
+      "bili-rss:https://t.bilibili.com/1282346669790199813",
       "bili-rss:https://t.bilibili.com/1282300294859849745",
       "bili-rss:https://t.bilibili.com/1281975584557105168",
       "bili-rss:https://t.bilibili.com/1281929209695961105",
@@ -253,8 +254,8 @@
       "bili-rss:https://t.bilibili.com/1280042849301168144",
       "bili-rss:https://t.bilibili.com/1279827909811372032",
       "bili-rss:https://t.bilibili.com/1279749073508761600",
-      "bili-rss:https://t.bilibili.com/1279671764105822216",
       "bili-rss:https://t.bilibili.com/1275220030510858274",
+      "bili-rss:https://t.bilibili.com/1279671764105822216",
       "bili-rss:https://t.bilibili.com/1277816338249678854",
       "bili-rss:https://t.bilibili.com/1277808607294914566",
       "bili-rss:https://t.bilibili.com/1277445253114101763",

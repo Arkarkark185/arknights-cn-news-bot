@@ -33,6 +33,7 @@
     ],
     "weibo-sina": [
       "sina:5379385122885433",
+      "sina:5381070749172853",
       "sina:5380405093205698",
       "sina:5380363581918601",
       "sina:5380057804571249",
@@ -271,6 +272,7 @@
       "sina:5337582931804642"
     ],
     "bilibili-rss": [
+      "bili-rss:https://t.bilibili.com/1286739139288367125",
       "bili-rss:https://t.bilibili.com/1286057521475223592",
       "bili-rss:https://t.bilibili.com/1286011146572136485",
       "bili-rss:https://t.bilibili.com/1285980212118421513",
@@ -282,8 +284,8 @@
       "bili-rss:https://t.bilibili.com/1285014748569534467",
       "bili-rss:https://t.bilibili.com/1285014617567789065",
       "bili-rss:https://t.bilibili.com/1285014359818371091",
-      "bili-rss:https://t.bilibili.com/1285013859506061321",
       "bili-rss:https://t.bilibili.com/1285013071400534016",
+      "bili-rss:https://t.bilibili.com/1285013859506061321",
       "bili-rss:https://t.bilibili.com/1285013844479967273",
       "bili-rss:https://t.bilibili.com/1285013586747326464",
       "bili-rss:https://t.bilibili.com/1285013511627341841",

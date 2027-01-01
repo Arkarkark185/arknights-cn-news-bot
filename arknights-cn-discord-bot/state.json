@@ -36,6 +36,7 @@
     "weibo-sina": [
       "sina:5382141543713798",
       "sina:5382142793883553",
+      "sina:5382488823957381",
       "sina:5382217033059270",
       "sina:5381869744423813",
       "sina:5381854644408249",
@@ -282,6 +283,10 @@
       "sina:5337582931804642"
     ],
     "bilibili-rss": [
+      "bili-rss:https://t.bilibili.com/1288191261257236519",
+      "bili-rss:https://t.bilibili.com/1287912947353387016",
+      "bili-rss:https://t.bilibili.com/1287836926449025041",
+      "bili-rss:https://t.bilibili.com/1287835691636490344",
       "bili-rss:https://t.bilibili.com/1287557324087492633",
       "bili-rss:https://t.bilibili.com/1287541862212567056",
       "bili-rss:https://t.bilibili.com/1287495476553187345",
